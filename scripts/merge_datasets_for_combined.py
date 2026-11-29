@@ -1,9 +1,9 @@
 from pathlib import Path
 
 # Configuration
-source_dirs = [Path("fineWeb"), Path("semeval"), Path("wikipedia")]
+source_dirs = [Path(r"C:\Users\David Lins\freshmansem\swahili-tokenizer-project\data\morfessor\fineWeb"), Path(r"C:\Users\David Lins\freshmansem\swahili-tokenizer-project\data\morfessor\semeval"), Path(r"C:\Users\David Lins\freshmansem\swahili-tokenizer-project\data\morfessor\wikipedia")]
 filenames = ["train.txt", "val.txt", "test.txt"]
-output_dir = Path("combined")
+output_dir = Path(r"C:\Users\David Lins\freshmansem\swahili-tokenizer-project\data\morfessor\combined")
 
 # Create the output folder if it doesn't exist
 output_dir.mkdir(parents=True, exist_ok=True)
